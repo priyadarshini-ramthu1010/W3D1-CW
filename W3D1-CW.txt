@@ -1,0 +1,41 @@
+create table employees(
+  emp_id INT PRIMARY KEY,
+  employee_name VARCHAR(50),
+  department VARCHAR(30),
+  salary INT
+);
+
+INSERT into employees VALUES(101,"Saran","IT",65000),
+                            (102,"Anitha","HR",45000),
+                            (103,"Karthik","Fianace",55000),
+                            (104,"Seha","IT",70000),
+                            (105,"Arjun","Mareting",48000),
+                            (106,"Sowmya","HR",52000),
+                            (107,"Varun","Finanace",60000),
+                            (108,"Priya","IT",58000),
+                            (109,"Charan","sales",43000),
+                            (110,"Sravya","marketing",62000);
+select * from employees;
+select employee_name,salary from employees ;
+select * from employees where department="IT";
+select * from employees where Salary >50000;
+select * from employees where Salary <60000;
+select * from employees where department="HR";
+select * from employees where department="IT" and salary>50000;
+select * from employees where department="Finanace";
+select * from employees where department="HR"or department="Fianance";
+select * from employees where department!="HR";
+select * from employees order by salary ASC;
+select * from employees order by salary desc;
+select * from employees order by employee_name asc;
+SELECT DISTINCT department FROM employees;select * from employees limit 3;
+select * from employees where Salary between 45000 and 60000;
+SELECT * FROM employees WHERE department IN ("IT", "Finanace","HR");
+select * from employees where employee_name like 'S%';
+select * from employees where employee_name like '%a';
+select * from employees where employee_name like '%ar%';
+select count(*) from employees;
+select sum(Salary) from employees;
+select avg(Salary) from employees;
+select max(Salary) from employees;
+select min(Salary) from employees;
